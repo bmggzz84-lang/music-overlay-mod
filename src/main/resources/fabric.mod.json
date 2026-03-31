@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "musicoverlay",
+  "version": "${version}",
+  "name": "Music Overlay",
+  "description": "Spotify and Tidal music overlay for Minecraft",
+  "authors": ["YourName"],
+  "contact": {
+    "homepage": "https://github.com/yourname/music-overlay",
+    "sources": "https://github.com/yourname/music-overlay"
+  },
+  "license": "MIT",
+  "icon": "assets/musicoverlay/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.musicoverlay.MusicOverlayMod"
+    ],
+    "modmenu": [
+      "com.musicoverlay.config.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "musicoverlay.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "cloth-config": ">=11.0.0"
+  },
+  "suggests": {
+    "modmenu": ">=7.0.0"
+  }
+}

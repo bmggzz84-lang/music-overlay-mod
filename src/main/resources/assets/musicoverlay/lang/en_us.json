@@ -1,0 +1,22 @@
+{
+  "mod.name": "Music Overlay",
+  "mod.description": "Spotify and Tidal music overlay for Minecraft",
+
+  "key.musicoverlay.toggle": "Toggle Music Overlay",
+  "key.musicoverlay.config": "Open Music Settings",
+  "key.musicoverlay.next": "Next Track",
+  "key.musicoverlay.previous": "Previous Track",
+  "key.musicoverlay.playpause": "Play/Pause",
+  "category.musicoverlay.general": "Music Overlay",
+
+  "text.musicoverlay.connect": "Connect to %s",
+  "text.musicoverlay.connected": "Connected to %s",
+  "text.musicoverlay.not_playing": "Not playing",
+  "text.musicoverlay.paused": "Paused",
+  "text.musicoverlay.no_track": "No track",
+
+  "config.musicoverlay.title": "Music Overlay Settings",
+  "config.musicoverlay.general": "General",
+  "config.musicoverlay.display": "Display",
+  "config.musicoverlay.advanced": "Advanced"
+}
